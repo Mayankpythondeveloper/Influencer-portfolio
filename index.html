@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakhi Rai - Professional Portfolio & Gallery</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Main Logo/Profile Photo Styling */
+        .main-profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #3498db;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+            font-weight: 600;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e17055;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        /* Stylish Photos Gallery Section */
+        .gallery-title {
+            text-align: center;
+            margin: 25px 0 15px 0;
+            color: #2c3e50;
+            font-size: 1.2rem;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .photo-gallery img {
+            width: 100%;
+            height: 110px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #ddd;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .photo-gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .social-links {
+            text-align: center;
+            margin: 20px 0 30px 0;
+        }
+
+        .social-links a {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #e4405f;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: opacity 0.3s ease;
+        }
+
+        .social-links a:hover {
+            opacity: 0.9;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e0e0e0;
+            margin: 30px 0;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #34495e;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #bdc3c7;
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #3498db;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        button {
+            flex: 1;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            transition: opacity 0.3s;
+        }
+
+        .whatsapp-btn {
+            background-color: #25d366;
+        }
+
+        .email-btn {
+            background-color: #ea4335;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #95a5a6;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <!-- Main Logo Style Profile Picture -->
+            <img src="image/image.jpg" alt="Rakhi Rai Logo Photo" class="main-profile-img">
+            <h1>Rakhi Rai</h1>
+            <p>Professional Social Media Influencer</p>
+            <span class="badge">verified☑️</span>
+
+            <!-- Stylish Photos Gallery Grid -->
+            <h3 class="gallery-title">✨ Photo Gallery ✨</h3>
+            <div class="photo-gallery">
+                <img src="stylish1.jpeg" alt="Stylish Photo 1">
+                <img src="image/stylish2.jpeg" alt="Stylish Photo 2">
+                <img src="image/stylish3.jpeg" alt="Stylish Photo 3">
+                <img src="image/stylish4.jpeg" alt="Stylish Photo 4">
+                <img src="image/stylish5.jpeg" alt="Stylish Photo 5">
+                <img src="image/stylish6.jpeg" alt="Stylish Photo 6">
+            </div>
+        </header>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/mayanksahu_10?igsh=MTl1Z3kzNTBsajVt&igsi=MTl1Z3kzNTBsajVt" target="_blank">Instagram Profile</a>
+        </div>
+
+        <hr>
+
+        <h2>Paid Promotion & Collaboration Form</h2>
+        
+        <form id="promoForm">
+            <div class="form-group">
+                <label for="brandName">1. Brand / Company Name:</label>
+                <input type="text" id="brandName" required placeholder="Enter brand name">
+            </div>
+
+            <div class="form-group">
+                <label for="contactPerson">2. Contact Person Name:</label>
+                <input type="text" id="contactPerson" required placeholder="Your name">
+            </div>
+
+            <div class="form-group">
+                <label for="brandLink">3. Official Website / Social Media Link:</label>
+                <input type="text" id="brandLink" placeholder="Website or handle">
+            </div>
+
+            <div class="form-group">
+                <label for="collabType">4. Type of Collaboration:</label>
+                <select id="collabType">
+                    <option value="Reel">Instagram Reel</option>
+                    <option value="Story">Instagram Story</option>
+                    <option value="Post">Feed Post</option>
+                    <option value="Brand Ambassador">Brand Ambassador</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="niche">5. Target Audience / Niche:</label>
+                <input type="text" id="niche" placeholder="e.g., Fashion, Lifestyle">
+            </div>
+
+            <div class="form-group">
+                <label for="budget">6. Proposed Budget / Offer:</label>
+                <input type="text" id="budget" placeholder="Enter budget details">
+            </div>
+
+            <div class="form-group">
+                <label for="deadlines">7. Campaign Dates / Deadlines:</label>
+                <input type="text" id="deadlines" placeholder="Expected timeline">
+            </div>
+
+            <div class="button-group">
+                <button type="button" class="whatsapp-btn" onclick="sendViaWhatsApp()">Send via WhatsApp</button>
+                <button type="button" class="email-btn" onclick="sendViaEmail()">Send via Email</button>
+            </div>
+        </form>
+
+        <footer>
+            <p>&copy; 2026 Rakhi Rai. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function getFormData() {
+            const brandName = document.getElementById('brandName').value;
+            const contactPerson = document.getElementById('contactPerson').value;
+            const brandLink = document.getElementById('brandLink').value;
+            const collabType = document.getElementById('collabType').value;
+            const niche = document.getElementById('niche').value;
+            const budget = document.getElementById('budget').value;
+            const deadlines = document.getElementById('deadlines').value;
+
+            return `*Paid Promotion Inquiry*\n\n` +
+                   `1. Brand Name: ${brandName}\n` +
+                   `2. Contact Person: ${contactPerson}\n` +
+                   `3. Link: ${brandLink}\n` +
+                   `4. Collab Type: ${collabType}\n` +
+                   `5. Niche: ${niche}\n` +
+                   `6. Budget: ${budget}\n` +
+                   `7. Deadlines: ${deadlines}`;
+        }
+
+        function sendViaWhatsApp() {
+            const dataText = getFormData();
+            const encodedText = encodeURIComponent(dataText);
+            const whatsappNumber = "919305183484"; // Apna WhatsApp number yahan dalein
+            window.open(`https://wa.me/${whatsappNumber}?text=${encodedText}`, '_blank');
+        }
+
+        function sendViaEmail() {
+            const brandName = document.getElementById('brandName').value;
+            const dataText = getFormData();
+            const subject = encodeURIComponent(`Paid Promotion Inquiry - ${brandName}`);
+            const body = encodeURIComponent(dataText);
+            window.location.href = `mailto:rakhirai.official@gmail.com?subject=${subject}&body=${body}`;
+        }
+    </script>
+</body>
+</html>
